@@ -1,4 +1,6 @@
 from bayern_scraper import fetch_kicker_news, save_daily_study_sheet
+from anki_injector import create_deck
+import datetime
 import re
 
 def extract_german_vocab(text):
@@ -29,11 +31,16 @@ def run_daily_routine():
     # Step 2: Extract Vocabulary
     print("\n[Step 2] Extracting high-value vocabulary...")
     vocab_dict = extract_german_vocab(article_text)
-    print(f"Extracted {len(vocab_dict)} words for today's study session:")
-    for word in vocab_dict.keys():
-        print(f" - {word}")
-        
-    print("\n[Step 2] Complete!")
+    print(f"Extracted {len(vocab_dict)} words for today's study session.")
+    print("[Step 2] Complete!")
+    
+    # Step 3: Inject into Anki
+    print("\n[Step 3] Generating Bionic Anki Deck...")
+    date_str = datetime.datetime.now().strftime("%Y-%m-%d")
+    create_deck(vocab_dict, deck_name=f"Bayern Daily Vocab {date_str}")
+    print("[Step 3] Complete!")
+    
+    print("\n=== HYPERFOCUS ROUTINE INITIALIZED SUCCESSFULLY ===")
     
 if __name__ == "__main__":
     run_daily_routine()
