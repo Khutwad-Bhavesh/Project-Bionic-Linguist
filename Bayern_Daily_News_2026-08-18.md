@@ -2,8 +2,8 @@
 
 > **Routine Trigger**: Read this Kicker.de article summary.
 
-**Tit**el: **Fü**r **ei**ne **ne**ue **Rekord**summe: **Pader**born **ho**lt **Ex-Bayer**n-Juwel **Vido**vic **au**s **Zag**reb
+**Tit**el: **LIV**E! **Dire**kter **Freis**toß: **Cha**vez **glei**cht **fü**r **di**e **Bay**ern **au**s
 
-**Zusammen**fassung: **De**r **S**C **Pader**born **ha**t **Gabr**iel **Vido**vic **vo**m **kroati**schen **Erstli**gisten **Din**amo **Zag**reb **verpfli**chtet. **Fü**r **de**n **Links**außen **zah**len **di**e **Ostwes**tfalen **me**hr **al**s **da**s **Dopp**elte **ihr**er **bishe**rigen **Rekorda**blöse.
+**Zusammen**fassung: **No**ch **ei**n **Te**st **vo**r **de**m **Super**cup: **Vo**r **de**m **Klass**iker **geg**en **Boru**ssia **Dort**mund **a**m **Sams**tag **unter**zieht **si**ch **de**r **F**C **Bay**ern **be**im **F**C **Heide**nheim **ein**em **letz**ten **Formc**heck.
 
 Quelle: 
